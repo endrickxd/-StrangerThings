@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stranger Things - El Otro Lado</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+
+    <div id="preloader">
+        <img src="assets/imagenes/Logo_Stranger-removebg-preview.png" alt="Cargando..." class="preloader-logo">
+        <div class="preloader-text">ENTRANDO AL OTRO LADO...</div>
+    </div>
+
+    <audio id="bg-music" src="/assets/Audio/Tema.mp3" loop></audio>
+    <button id="music-toggle" aria-label="Controlar música">
+        <i class="fa-solid fa-volume-xmark"></i>
+    </button>
+
+    <section id="hero">
+        <div class="hero-bg-image"></div>
+        <div class="hero-fog"></div> <div class="hero-content">
+            <h1 class="hero-title">STRANGER<br><span class="flicker-text">THINGS</span></h1>
+            <p class="hero-subtitle">Cuando un niño desaparece, sus amigos, la familia y la policía se ven envueltos en una serie de eventos misteriosos al tratar de encontrarlo. Su ausencia coincide con el avistamiento de una criatura terrorífica y la aparición de una extraña niña..</p>
+        </div>
+        <a href="#series-info" class="scroll-down">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <section id="series-info" class="content-section">
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Año de Estreno</h3>
+                <p>2016</p>
+            </div>
+            <div class="info-card">
+                <h3>IMDb Rating</h3>
+                <p>8.7/10</p>
+            </div>
+            <div class="info-card">
+                <h3>Rotten Tomatoes</h3>
+                <p>92%</p>
+            </div>
+        </div>
+        <h2>¿Qué es Stranger Things?</h2>
+        <p class="description-text">En el pequeño pueblo de Hawkins, Indiana, en los años 80, la desaparición de un niño desencadena una serie de eventos sobrenaturales. Mientras sus amigos, familia y la policía local buscan respuestas, se ven arrastrados a un extraordinario misterio que involucra experimentos secretos del gobierno, aterradoras fuerzas paranormales y a una niña muy peculiar con habilidades psicoquinéticas.</p>
+        <p class="description-text">Una nostálgica mezcla de ciencia ficción, terror y drama adolescente que rinde homenaje a las obras de Steven Spielberg, Stephen King y las películas de los 80.</p>
+    </section>
+
+    <section id="characters" class="content-section">
+        <h2>Los Protagonistas</h2>
+        <div class="characters-grid">
+            <div class="character-card">
+                <img src="assets/imagenes/Once1.jpg" alt="Eleven" class="parallax-img" data-speed="-0.1">
+                <div class="character-overlay">
+                    <h3>Eleven (Once)</h3>
+                    <p>Una misteriosa niña con habilidades psicoquinéticas. Su pasado es un enigma y su poder, la clave de todo.</p>
+                    <button class="read-more-btn">Ver más</button>
+                </div>
+            </div>
+            <div class="character-card">
+                <img src="assets/imagenes/Mike.jpg" alt="Mike" class="parallax-img" data-speed="0.1">
+                <div class="character-overlay">
+                    <h3>Mike Wheeler</h3>
+                    <p>El líder del grupo. Leal y decidido, hará lo que sea por encontrar a su amigo Will y proteger a Eleven.</p>
+                    <button class="read-more-btn">Ver más</button>
+                </div>
+            </div>
+            <div class="character-card">
+                <img src="assets/imagenes/Dustin.png" alt="Dustin" class="parallax-img" data-speed="-0.05">
+                <div class="character-overlay">
+                    <h3>Dustin Henderson</h3>
+                    <p>El diplomático y científico del grupo. Su curiosidad (y su amor por los snacks) no tiene límites.</p>
+                    <button class="read-more-btn">Ver más</button>
+                </div>
+            </div>
+             <div class="character-card">
+                <img src="assets/imagenes/Lucas.png" alt="Lucas" class="parallax-img" data-speed="0.05">
+                <div class="character-overlay">
+                    <h3>Lucas Sinclair</h3>
+                    <p>El escéptico y pragmático. Siempre preparado con su tirachinas, es el protector valiente del equipo.</p>
+                    <button class="read-more-btn">Ver más</button>
+                </div>
+            </div>
+            <div class="character-card">
+                <img src="assets/imagenes/Will.png" alt="Will" class="parallax-img" data-speed="-0.1">
+                <div class="character-overlay">
+                    <h3>Will Byers</h3>
+                    <p>El niño que desapareció. Su conexión con el "Otro Lado" es más profunda y peligrosa de lo que nadie imagina.</p>
+                    <button class="read-more-btn">Ver más</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="seasons" class="content-section">
+        <h2>Las Temporadas</h2>
+        <div class="seasons-tabs">
+            <div class="tab-buttons">
+                <button class="tab-button active" data-season="1">Temporada 1</button>
+                <button class="tab-button" data-season="2">Temporada 2</button>
+                <button class="tab-button" data-season="3">Temporada 3</button>
+                <button class="tab-button" data-season="4">Temporada 4</button>
+            </div>
+            <div class="tab-content">
+                <div id="season-1" class="season-panel active">
+                    <h3>Temporada 1: El Despertar del Otro Lado</h3>
+                    <p>La temporada que lo inició todo, donde la desaparición de Will Byers abre una brecha entre dos mundos.</p>
+                    <div class="episodes-grid">
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo1.png" alt="Episodio 1">
+                            <h4>Capítulo Uno: La desaparición de Will Byers</h4>
+                            <p>En el otoño de 1983, un niño desaparece misteriosamente de Hawkins, Indiana, mientras una niña enigmática con habilidades extraordinarias escapa de un laboratorio secreto.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo2.jpg" alt="Episodio 2">
+                            <h4>Capítulo Dos: La loca de Maple Street</h4>
+                            <p>Mientras la búsqueda de Will continúa, Joyce Byers cree que puede comunicarse con su hijo. Hopper investiga el laboratorio y Mike esconde a Eleven en su casa.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo3.jpg" alt="Episodio 3">
+                            <h4>Capítulo Tres: Luces de navidad</h4>
+                            <p>Eleven revela a Mike, Dustin y Lucas que Will está vivo. Joyce instala luces de Navidad en su casa para comunicarse con Will.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo4.jpg" alt="Episodio 4">
+                            <h4>Capítulo Cuatro: El cuerpo</h4>
+                            <p>Se encuentra un cuerpo en el lago, pero Joyce insiste en que no es Will. Los chicos intentan contactar a Will usando la radio de Dustin.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo5.jpg" alt="Episodio 5">
+                            <h4>Capítulo Cinco: La pulga y el acróbata</h4>
+                            <p>Hopper irrumpe en el laboratorio para buscar pruebas. Los chicos, con la ayuda de Eleven, se aventuran al "Otro Lado" para encontrar a Will.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo6.jpg" alt="Episodio 6">
+                            <h4>Capítulo Seis: El monstruo</h4>
+                            <p>Nancy y Jonathan se unen para encontrar a la criatura que aterroriza Hawkins, mientras Hopper y Joyce descubren la verdad detrás del laboratorio.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo7.jpg" alt="Episodio 7">
+                            <h4>Capítulo Siete: La bañera</h4>
+                            <p>Para contactar a Will de nuevo, el grupo necesita una "bañera de aislamiento". Eleven revela más sobre su pasado y el Demogorgon.</p>
+                        </div>
+                        <div class="episode-card">
+                            <img src="assets/imagenes/Capitulo8.jpg" alt="Episodio 8">
+                            <h4>Capítulo Ocho: El otro lado</h4>
+                            <p>El equipo se prepara para un enfrentamiento final con el Demogorgon. Eleven hace un sacrificio para proteger a sus amigos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="season-2" class="season-panel">
+                    <h3>Temporada 2: El Azotamentes</h3>
+                    <p>Un año después, la sombra del Otro Lado se expande y un nuevo horror amenaza Hawkins. Will está conectado a una entidad oscura.</p>
+                     <div class="episodes-grid">
+                        <div class="episode-card placeholder">
+                            <h4>¡Próximamente!</h4>
+                        </div>
+                    </div>
+                </div>
+                <div id="season-3" class="season-panel">
+                    <h3>Temporada 3: La Batalla de Starcourt</h3>
+                    <p>Verano de 1985. El nuevo centro comercial Starcourt es el centro de atención, pero un mal ancestral se esconde bajo tierra.</p>
+                    <div class="episodes-grid">
+                        <div class="episode-card placeholder">
+                            <h4>¡Próximamente!</h4>
+                        </div>
+                    </div>
+                </div>
+                <div id="season-4" class="season-panel">
+                    <h3>Temporada 4: La Amenaza de Vecna</h3>
+                    <p>Con el grupo separado, una nueva y terrorífica entidad emerge del Otro Lado, llevando la lucha a un nivel nunca visto.</p>
+                    <div class="episodes-grid">
+                        <div class="episode-card placeholder">
+                            <h4>¡Próximamente!</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="creatures" class="content-section">
+        <h2>Criaturas del Otro Lado</h2>
+        <div class="creature-gallery">
+            <div class="creature-card">
+                <img src="assets/imagenes/Demo.jpg" alt="Demogorgon" class="parallax-img" data-speed="-0.08">
+                <div class="creature-info">
+                    <h3>El Demogorgon</h3>
+                    <p>La primera criatura conocida del Otro Lado. Un depredador letal sin rostro, atraído por la sangre.</p>
+                    <span class="read-more-toggle">Leer más</span>
+                    <div class="full-description">
+                        <p>El Demogorgon es una bestia bípeda y humanoide que habita en el Mundo del Revés. Tiene una cabeza con forma de flor que se abre en cinco "pétalos" cuando ataca, revelando una boca llena de dientes afilados. Posee una fuerza considerable y la capacidad de viajar entre dimensiones, siendo el principal antagonista en la primera temporada.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="creature-card">
+                <img src="assets/imagenes/Demodogs.jpg" alt="Demodogs" class="parallax-img" data-speed="0.08">
+                <div class="creature-info">
+                    <h3>Demodogs</h3>
+                    <p>Las etapas juveniles del Demogorgon. Pequeños, rápidos y letales en manada.</p>
+                    <span class="read-more-toggle">Leer más</span>
+                    <div class="full-description">
+                        <p>Los Demodogs son la etapa de crecimiento de los Demogorgons. Se desarrollan a partir de larvas que Will Byers expele. Son criaturas cuadrúpedas que actúan como perros de ataque para el Azotamentes, con la misma cabeza floral que sus contrapartes adultas. Son muy agresivos y un peligro constante en la Temporada 2.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="creature-card">
+                <img src="assets/imagenes/Azotamentes.png" alt="Azotamentes" class="parallax-img" data-speed="-0.06">
+                <div class="creature-info">
+                    <h3>El Azotamentes</h3>
+                    <p>La entidad suprema del Otro Lado. Controla todo y busca expandirse a nuestra dimensión.</p>
+                    <span class="read-more-toggle">Leer más</span>
+                    <div class="full-description">
+                        <p>El Azotamentes (también conocido como Mind Flayer) es la mente colmena y la fuerza gobernante del Mundo del Revés. Es una entidad gigantesca y sombría que tiene la capacidad de controlar mentes, tanto humanas como de otras criaturas. Su objetivo principal es invadir y consumir la dimensión de la Tierra. Fue el antagonista principal de las Temporadas 2 y 3.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="creature-card">
+                <img src="assets/imagenes/Vecna.jpg" alt="Vecna" class="parallax-img" data-speed="0.06">
+                <div class="creature-info">
+                    <h3>Vecna</h3>
+                    <p>La nueva y más aterradora amenaza, un ser humanoide con poderes telepáticos letales.</p>
+                    <span class="read-more-toggle">Leer más</span>
+                    <div class="full-description">
+                        <p>Vecna es la forma final de Henry Creel (001), quien fue enviado al Mundo del Revés por Eleven. Es un ser increíblemente poderoso con habilidades psíquicas capaces de torturar y asesinar a sus víctimas en su mente, creando portales entre dimensiones en el proceso. Es el antagonista principal de la Temporada 4, y su apariencia es un horrible híbrido entre humano y criatura del Mundo del Revés.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trailer" class="content-section">
+        <h2>Tráiler Oficial (T4)</h2>
+        <div class="video-container modern-frame">
+            <iframe 
+                src="assets/Video/Trailer.mp4" 
+                title="Trailer" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+    
+    <section id="trivia" class="content-section">
+        <h2>Curiosidades</h2>
+        <div class="trivia-grid">
+            <div class="trivia-card">
+                <h3>Inspiración Retro</h3>
+                <p>La serie se inspira en obras de Stephen King (It, Firestarter), películas de Steven Spielberg (E.T., The Goonies) y juegos de rol como Dungeons & Dragons.</p>
+            </div>
+            <div class="trivia-card">
+                <h3>El Título Original</h3>
+                <p>El título de trabajo original de la serie no era "Stranger Things", sino "Montauk", por la teoría de la conspiración del Proyecto Montauk.</p>
+            </div>
+            <div class="trivia-card">
+                <h3>Casting de Ensueño</h3>
+                <p>Los hermanos Duffer audicionaron a más de mil niños y adultos. Millie Bobby Brown se rapó la cabeza para el papel de Eleven sin dudarlo.</p>
+            </div>
+             <div class="trivia-card">
+                <h3>Easter Eggs a los 80</h3>
+                <p>Cada episodio está repleto de referencias a la cultura pop de los 80: películas, música, videojuegos y moda de la época.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Un proyecto hecho por un fan. Stranger Things es una marca registrada de Netflix.</p>
+        <div class="social-links">
+            <a href="www.instagram.com/endricxavier1" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/XavierMatos" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/endrickxd" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script src="Js/script.js"></script>
+</body>
+</html>
